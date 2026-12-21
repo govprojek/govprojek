@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Jekeri 👋
 
-<!--
-**govprojek/govprojek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Serving communities, everywhere.** 🌏
+*Lingkod Barangay, Lingkod Bayan*
 
-Here are some ideas to get you started:
+I'm a governance and disaster-risk practitioner with **28 years of public service**. I now build **offline-first apps, AI video tools and disaster risk reduction (DRR) solutions** for governments, organizations and communities around the world.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ What I do
+
+- **App development**: offline-first, mobile-friendly tools that work on unreliable internet, with data export and audit-ready records
+- **AI video creation**: cinematic, multi-shot videos for storytelling, training and public information
+- **Governance and DRR consulting**: local government planning, compliance, disaster preparedness and capacity building
+- **Digital toolkits**: Excel-based templates for local governments and community organizations
+
+## 🧰 Tools I work with
+
+`HTML/JavaScript` · `Excel` · `Google Flow / Veo` · `Claude` · `Gemini` · `GitHub`
+
+## 🌏 Focus areas
+
+Disaster risk reduction · Local governance · Public safety · Civic tech · Community resilience · Emergency preparedness
+
+## 🤝 Let's connect
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/jptaningco/)
+- 📘 [Disaster preparedness for everyone](https://www.facebook.com/handaphglobal/)
+- 🗂️ [GovProJekeri Master Hub](https://claude.ai/artifact/77bk2GHZ4TFzSGmrYDwoqB)
+
+*Open to freelance projects and collaborations worldwide.*
